@@ -1,12 +1,12 @@
 Hi 👋, I'm Bhagyaraj
 
-👨‍💻 CSE Engineering Student | Developer | Tech Enthusiast
+👨‍💻ISE Engineering Student | Developer | Tech Enthusiast
 
 I'm a Computer Science and Engineering student who enjoys learning programming, building projects, and exploring new technologies.
 
 🚀 About Me
 
-- 🎓 Computer Science & Engineering student
+- 🎓 Information Science & Engineering student
 - 💻 Interested in Software Development, IoT, and Web Development
 - 🌱 Currently learning and improving my skills in C, Java, Python, HTML, CSS, and JavaScript
 - 🔧 Enjoy working with ESP32, sensors, databases, and full-stack applications
