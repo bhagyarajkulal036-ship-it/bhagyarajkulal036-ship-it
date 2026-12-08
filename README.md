@@ -2,7 +2,7 @@ Hi 👋, I'm Bhagyaraj
 
 👨‍💻ISE Engineering Student | Developer | Tech Enthusiast
 
-I'm a Computer Science and Engineering student who enjoys learning programming, building projects, and exploring new technologies.
+I'm a Information Science and Engineering student who enjoys learning programming, building projects, and exploring new technologies.
 
 🚀 About Me
 
